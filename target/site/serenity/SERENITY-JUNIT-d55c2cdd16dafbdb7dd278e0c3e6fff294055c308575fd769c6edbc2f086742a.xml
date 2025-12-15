@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?><testsuite errors="2" failures="0" name="atstUIAutomation.features.search.ShoppingCartTest" skipped="0" tests="2" time="8.4" timestamp="2025-12-14 07:10:48"><testcase classname="atstUIAutomation.features.search.ShoppingCartTest" name="Add to cart searched product"><error message="Could not instantiate class org.openqa.selenium.chrome.ChromeDriver" type="net.thucydides.core.webdriver.DriverConfigurationError">Could not instantiate class org.openqa.selenium.chrome.ChromeDriver</error><system-err>Could not instantiate class org.openqa.selenium.chrome.ChromeDriver&#13;
+atstUIAutomation.steps.serenity.NavigationSteps.navigate_to_homepage(NavigationSteps.java:13)&#13;
+atstUIAutomation.features.search.ShoppingCartTest.add_to_cart_searched_product(ShoppingCartTest.java:40)&#13;
+</system-err></testcase><testcase classname="atstUIAutomation.features.search.ShoppingCartTest" name="Remove product from cart"><error message="Could not instantiate class org.openqa.selenium.chrome.ChromeDriver" type="net.thucydides.core.webdriver.DriverConfigurationError">Could not instantiate class org.openqa.selenium.chrome.ChromeDriver</error><system-err>Could not instantiate class org.openqa.selenium.chrome.ChromeDriver&#13;
+atstUIAutomation.steps.serenity.NavigationSteps.navigate_to_homepage(NavigationSteps.java:13)&#13;
+atstUIAutomation.features.search.ShoppingCartTest.add_to_cart_searched_product(ShoppingCartTest.java:40)&#13;
+atstUIAutomation.features.search.ShoppingCartTest.remove_product_from_cart(ShoppingCartTest.java:48)&#13;
+</system-err></testcase></testsuite>
